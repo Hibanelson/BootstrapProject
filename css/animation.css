@@ -1,0 +1,62 @@
+@keyframes typing {
+    0% {content: " l";}
+    2% {content: " la";}
+    4% {content: " lar";}
+    6% {content: " larry";}
+    8% {content: " larry d";}
+    10%{content: " larry da";}
+    12%{content: " larry dan";}
+    14%{content: " larry dani";}
+    16%{content: " larry danie";}
+    18%{content: " larry daniel";}
+    20%{content: " larry daniels";}
+    22%{content: " larry daniel";}
+    23%{content: " larry danie";}
+    24%{content: " larry dani";}
+    25%{content: " larry dan";}
+    26%{content: " larry da";}
+    27%{content: " larry da";}
+    28%{content: " larry d";}
+    29%{content: " larry";}
+    30%{content: " larr";}
+    31%{content: " lar";}
+    32%{content: " la";}
+    33%{content: " l";}
+    36%{content: " ";}
+    38%{content: " d ";}
+    40%{content: " de";}
+    42%{content: " dev";}
+    44%{content: " deve";}
+    46%{content: " devel";}
+    68%{content: " develo";}
+    50%{content: " develop";}
+    52%{content: " develope";}
+    54%{content: " developer";}
+    55%{content: " develope";}
+    56%{content: " develop";}
+    57%{content: " develo";}
+    58%{content: " devel";}
+    59%{content: " deve";}
+    60%{content: " dev";}
+    61%{content: " de";}
+    62%{content: " d";}
+    63%{content: " ";}
+    65%{content: " d";}
+    68%{content: " de";}
+    71%{content: " des";}
+    74%{content: " desi";}
+    77%{content: " desig";}
+    80%{content: " design";}
+    83%{content: " designe";}
+    86%{content: " designer";}
+    87%{content: " designe";}
+    88%{content: " design";}
+    89%{content: " desig";}
+    90%{content: " desi";}
+    91%{content: " des";}
+    92%{content: " de";}
+    93%{content: " d";}
+    94%{content: " ";}
+    
+
+}

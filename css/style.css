@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    transition: 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.5);
+    transition: 0.3s;
+}
+a:hover {
+    color: rgba(0,0,0,.7);
+}
+img {
+    max-width: 100%;
+}
+progress {
+  width: 100%;
+  height: 26px;
+  appearance: none;
+  -webkit-appearance: none;
+  border: none;
+  border-radius: 6px;
+  background-color: #e5e5e5;
+  overflow: hidden;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+/* Chrome / Safari */
+progress::-webkit-progress-bar {
+  background-color: #e5e5e5;
+  border-radius: 6px;
+}
+
+progress::-webkit-progress-value {
+  background-color: #212529;
+  border-radius: 6px;
+}
+
+/* Firefox */
+progress::-moz-progress-bar {
+  background-color: #212529;
+  border-radius: 6px;
+}
+.container {
+    width: 85%;
+    margin: auto;
+}
+.section__header {
+    font-weight: 900;
+    font-size: 40px;
+    position: relative;
+    padding: 1px;
+    text-align: center;
+    color: #212529;
+}
+/*nav styling*/
+nav {
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgb(86 83 83 / 50%);
+    color: rgba(255, 255, 255, 0.5);
+}
+nav > .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav h2:hover {
+    cursor: pointer;
+    color: rgba(0,0,0,.7);
+}
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+/* Hero Section */
+main {
+    background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url(../images/bg.jpeg);
+    background-size: cover;
+    background-position: center;
+    padding: 45px;
+    text-align: center;
+}
+main > h1 {
+    color: white;
+    font-size: 55px;
+}
+main > p {
+    font-size: 64px;
+    color: white;
+    font-weight: lighter;
+}
+main > p::after {
+    content: "|";
+    font-weight: 300;
+    animation: typing 8s infinite;
+}
+main .social {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+main a, main a:hover {
+    color: white;
+}
+main a {
+    padding: 5px 10px;
+    background-color: rgba(0,0,0,0.8);
+    border-radius: 50%;
+}
+/* About section */
+.about > .container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.about .about__img {
+    max-width: 40%;
+}
+.about .about__content {
+    max-width: 55%;
+}
+.about .about__header {
+    font-size: 40px;
+    color: #212529;
+}
+.about .about__title {
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 10px 0;
+}
+.about .about__desc {
+    color: #888;
+    margin-bottom: 50px;
+}
+.about span {
+    font-weight: bold;
+}
+.about progress:first-child::before {
+    content: "Web Design";
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    color: white;
+    font-size: 12px;
+}
+.about progress:first-child::after {
+    content: "95%";
+    position: absolute;
+    right: 6%;
+    top: 5px;
+    color: white;
+    font-size: 12px;
+}
+.about progress:nth-child(2)::before {
+    content: "Branding";
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    color: white;
+    font-size: 12px;
+}
+.about progress:nth-child(2)::after {
+    content: "80%";
+    position: absolute;
+    right: 21%;
+    top: 5px;
+    color: white;
+    font-size: 12px;
+}
+.about progress:last-child::before {
+    content: "Development";
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    color: white;
+    font-size: 12px;
+}
+.about progress:last-child::after {
+    content: "90%";
+    position: absolute;
+    right: 11%;
+    top: 5px;
+    color: white;
+    font-size: 12px;
+}
+.about .download {
+    padding: 10px 25px;
+    background-color: #000;
+    color: white;
+    border-radius: 6px;
+    border: none;
+}
+.about .download:hover {
+    cursor: pointer;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+.about .contact {
+    padding: 9px 25px;
+    background-color: white;
+    color: black;
+    border-radius: 6px;
+    border: 1px solid black;
+}
+.about .contact:hover {
+    cursor: pointer;
+    background-color: #000;
+    color: white;
+}
+/* Services section */
+.services {
+    background-color: #f7f7f7;
+    padding: 50px 0;
+}
+.services__wrapper {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.services__item {
+    width: 350px;
+    height: 230px;
+    margin-bottom: 40px;
+    background-color: white;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.services__icon {
+    padding:20px 25px;
+    background-color: #f4f4f4;
+    border-radius: 100%;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.services__icon:hover {
+    background-color: #343434;
+    color: white;
+}
+.services__icon i {
+    font-weight: 900;
+    font-size: 24px;
+}
+.services__title {
+    font-size: 18px;
+    font-weight: 800;
+    color: #212529;
+    margin-bottom: 15px;
+}
+.services__desc {
+    word-spacing: 2px;
+    font-size: 14px;
+    color: #748182;
+    padding: 10px;
+}
